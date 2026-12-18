@@ -1,0 +1,4 @@
+- [ ] The tests workflow is green on the latest commit.
+- [ ] A reviewer from a different model vendor completed the review.
+- [ ] Application behaviour is unchanged.
+- [ ] A human has approved the change before merge (solo owner confirms by deliberately merging).

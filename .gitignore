@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.env.*
+!.env.example
+.ordewell/
+*.joblib
+*.pickle
+*.pkl
+*.parquet
+*.xlsx
+*.csv.gz
+*.geojson
+*.pem
+*.key

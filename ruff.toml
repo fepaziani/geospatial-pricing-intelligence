@@ -1,0 +1,23 @@
+target-version = "py312"
+
+[lint.per-file-ignores]
+"app.py" = ["I001"] # Retain the dashboard's existing import order.
+"pricing.py" = [
+    "TRY004", # Preserve ValueError for invalid numeric inputs.
+    "C408", # Preserve the existing keyword-based recommendation dict.
+]
+"tests/test_batch.py" = [
+    "I001", # Retain spacing after the batch test imports.
+    "PLW1510", # Negative CLI cases inspect nonzero return codes.
+    "C408", # Expected rows use keyword-style dicts.
+]
+"tests/test_dashboard.py" = [
+    "I001", # Retain spacing after the dashboard test imports.
+    "SIM905", # Keep the expected header readable as one string.
+]
+"tests/test_money.py" = [
+    "I001", # Keep decimal imports grouped together.
+    "C408", # Expected recommendations use keyword-style dicts.
+]
+"tests/test_pricing.py" = ["I001"] # Retain the pricing test's import order.
+"tests/test_quotes.py" = ["I001"] # Retain spacing after the quote test imports.

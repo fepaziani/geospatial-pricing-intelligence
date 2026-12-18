@@ -1,0 +1,73 @@
+service,region,scope,provider,price
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 1,246.03
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 2,175.38
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 3,204.13
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 4,198.17
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 5,257.19
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 6,250.32
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 7,275.1
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 8,182.5
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 9,221.02
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 10,175.93
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 11,197.64
+Refrigerator repair,Region A,"Labor only, minor repair",Demo provider 12,230.62
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 1,201.88
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 2,224.67
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 3,284.32
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 4,270.44
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 5,227.53
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 6,276.31
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 7,305.42
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 8,199.23
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 9,304.94
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 10,290.7
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 11,243.37
+Refrigerator repair,Region B,"Labor only, minor repair",Demo provider 12,218.94
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 1,221.15
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 2,165.29
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 3,143.35
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 4,143.7
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 5,211.27
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 6,189.34
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 7,207.64
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 8,200.68
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 9,183.26
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 10,222.58
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 11,169.07
+Sofa cleaning,Region A,Three-seat sofa,Demo provider 12,184.68
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 1,241.09
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 2,219.27
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 3,244.44
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 4,215.01
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 5,228.17
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 6,159.99
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 7,178.84
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 8,185.2
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 9,163.51
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 10,179.34
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 11,165.7
+Sofa cleaning,Region B,Three-seat sofa,Demo provider 12,184.02
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 1,101.45
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 2,88.58
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 3,88.83
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 4,81.2
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 5,83.93
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 6,115.74
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 7,102.03
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 8,100.18
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 9,79.38
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 10,105.88
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 11,79.01
+Shower repair,Region A,"Heating element replacement, labor only",Demo provider 12,89.27
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 1,135.99
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 2,116.9
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 3,112.36
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 4,119.33
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 5,127.98
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 6,124.33
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 7,94.45
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 8,83.69
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 9,99.17
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 10,96.56
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 11,93.46
+Shower repair,Region B,"Heating element replacement, labor only",Demo provider 12,133.44
